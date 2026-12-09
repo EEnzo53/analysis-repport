@@ -31,6 +31,3 @@ Un spécificateur inconnu ne consomme aucun argument, donc les va_arg suivants s
 "% d" : mon _printf affiche % d, alors que printf affiche 42.
 
 Les tests on été faits sur mon vscode de base, avec ma propre fonction _printf comparé au vrais printf.
-Je constate la différence sur "abc%" sans pouvoir l'expliquer avec certitude.
-
-
